@@ -11,7 +11,7 @@ android {
 
 	defaultConfig {
 		applicationId = "com.sidephone.calculator"
-		minSdk = 31
+		minSdk = 36
 		targetSdk = 37
 		versionCode = 2
 		versionName = "1.1"
