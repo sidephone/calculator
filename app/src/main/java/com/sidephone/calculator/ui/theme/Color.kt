@@ -15,8 +15,8 @@ val LightColorScheme = lightColorScheme(
 	onPrimary = Color(0XFFFFFFFF),
 
 	// "AC" button
-	secondary = Color(0xFFD5EFEB),
-	onSecondary = Color(0xFF164E49),
+	secondary = Color(0xFFD6EBEE),
+	onSecondary = Color(0xFF17525C),
 
 	// all other buttons
 	tertiary = Color(0xFFE8E9EB),
