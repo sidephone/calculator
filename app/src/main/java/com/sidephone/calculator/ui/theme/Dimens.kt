@@ -38,6 +38,8 @@ object Dimens {
 	val hintCellBorderRadius = 20.dp
 	val hintCellMinWidth = 56.dp
 	val hintCellSpacing = 4.dp
-	val hintCellQwertyPadding = 0.dp
+
+	val hintCellT9MinWidth = 38.dp
 	val hintCellT9Padding = 4.dp
+	val hintCellT9Spacing = 6.dp
 }
