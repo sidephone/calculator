@@ -13,13 +13,12 @@ import com.sidephone.calculator.ui.theme.Dimens
 
 @Composable
 fun HintsDpad(modifier: Modifier = Modifier, grid: List<List<Hint?>>) {
-	Row(modifier = modifier) {
+	Row(modifier = modifier, horizontalArrangement = Arrangement.Center) {
 		grid.forEach { column ->
-			Column(modifier = Modifier.padding(Dimens.hintCellSpacing / 2), verticalArrangement = Arrangement.spacedBy(Dimens.hintCellSpacing)) {
-				column.forEach { hint -> HintCell(
+			Column(modifier = Modifier.padding(Dimens.hintCellSpacing), verticalArrangement = Arrangement.spacedBy(Dimens.hintCellT9Spacing)) {
+				column.forEachIndexed { i, hint -> HintCell(
 					hint = hint,
-					padding = Dimens.hintCellT9Padding,
-					modifier = Modifier.weight(1f).width(Dimens.hintCellMinWidth),
+					modifier = Modifier.weight(if (i < 3) 1f else 0.5f).width(Dimens.hintCellT9MinWidth),
 				) }
 			}
 		}

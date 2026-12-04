@@ -17,11 +17,11 @@ import com.sidephone.calculator.ui.theme.Dimens
 fun PanelCompactQwerty(modifier: Modifier, calculator: Calculator) {
 	val grid: List<List<Hint?>> = listOf(
 		listOf(
-			Hint(functionLabelResId = 0),
-			Hint(functionLabelResId = 0),
-			Hint(functionLabelResId = 0),
-			Hint(functionLabelResId = 0),
 			Hint(functionLabelResId = R.string.button_ac, secondaryStyle = true),
+			Hint(),
+			Hint(),
+			Hint(),
+			Hint(),
 		),
 
 		listOf(
@@ -41,7 +41,7 @@ fun PanelCompactQwerty(modifier: Modifier, calculator: Calculator) {
 		),
 
 		listOf(
-			Hint(functionLabelResId = 0),
+			Hint(),
 			Hint(functionLabelResId = R.string.button_7),
 			Hint(functionLabelResId = R.string.button_8),
 			Hint(functionLabelResId = R.string.button_9),
@@ -49,8 +49,8 @@ fun PanelCompactQwerty(modifier: Modifier, calculator: Calculator) {
 		),
 
 		listOf(
-			Hint(functionLabelResId = 0),
-			Hint(functionLabelResId = 0),
+			Hint(),
+			Hint(),
 			Hint(functionLabelResId = R.string.button_0),
 			Hint(functionLabelResId = R.string.button_period, functionLabelIsLarge = true),
 			Hint(

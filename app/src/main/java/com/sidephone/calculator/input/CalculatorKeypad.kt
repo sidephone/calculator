@@ -61,7 +61,7 @@ class CalculatorKeypad(inputManager: InputManager) : ForeignKeypad(inputManager)
 		keyActions[KeyEvent.KEYCODE_L] = Action.DIVIDE
 
 		// main functions
-		keyActions[KeyEvent.KEYCODE_ENDCALL] = Action.ALL_CLEAR
+		keyActions[KeyEvent.KEYCODE_CALL] = Action.ALL_CLEAR
 		keyActions[KeyEvent.KEYCODE_DEL] = Action.BACKSPACE
 		keyActions[KeyEvent.KEYCODE_ENTER] = Action.EQUALS
 	}
@@ -90,7 +90,7 @@ class CalculatorKeypad(inputManager: InputManager) : ForeignKeypad(inputManager)
 		keyActions[KeyEvent.KEYCODE_DPAD_LEFT] = Action.DIVIDE
 
 		// main functions
-		keyActions[KeyEvent.KEYCODE_ENDCALL] = Action.ALL_CLEAR
+		keyActions[KeyEvent.KEYCODE_CALL] = Action.ALL_CLEAR
 		keyActions[KeyEvent.KEYCODE_DEL] = Action.BACKSPACE
 		keyActions[KeyEvent.KEYCODE_ENTER] = Action.EQUALS
 	}

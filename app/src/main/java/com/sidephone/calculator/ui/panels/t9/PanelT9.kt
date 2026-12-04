@@ -1,6 +1,5 @@
 package com.sidephone.calculator.ui.panels.t9
 
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -72,9 +71,7 @@ fun PanelT9(modifier: Modifier, calculator: Calculator, allowTouch: Boolean) {
 		ExpressionField(modifier = Modifier.weight(4f), calculator = calculator)
 		HorizontalDivider(modifier = Modifier.fillMaxWidth().padding(vertical = Dimens.dividerHorizontal))
 		Row(modifier = Modifier.weight(3f)) {
-			Box(modifier = Modifier.width(Dimens.hintCellMinWidth))
-			HintsDpad(modifier = Modifier.weight(1f), grid = dpadHints)
-			VerticalDivider(modifier = Modifier.fillMaxHeight().padding(horizontal = Dimens.dividerVertical))
+			// left
 			HintsT9Side(
 				modifier = Modifier.padding(horizontal = Dimens.hintCellT9Padding).width(Dimens.hintCellMinWidth),
 				top = Hint(
@@ -82,6 +79,21 @@ fun PanelT9(modifier: Modifier, calculator: Calculator, allowTouch: Boolean) {
 					secondaryStyle = true,
 					onClick = if (allowTouch) {{ calculator.onAction(Action.ALL_CLEAR) }} else null
 				),
+				middle = Hint(),
+				bottom = Hint()
+			)
+
+			VerticalDivider(modifier = Modifier.fillMaxHeight().padding(horizontal = Dimens.dividerVertical))
+
+			// dpad
+			HintsDpad(modifier = Modifier.weight(1f), grid = dpadHints)
+
+			VerticalDivider(modifier = Modifier.fillMaxHeight().padding(horizontal = Dimens.dividerVertical))
+
+			// right
+			HintsT9Side(
+				modifier = Modifier.padding(horizontal = Dimens.hintCellT9Padding).width(Dimens.hintCellMinWidth),
+				top = Hint(),
 				middle = Hint(
 					functionLabelResId = R.string.button_backspace,
 					onClick = if (allowTouch) {{ calculator.onAction(Action.BACKSPACE) }} else null
