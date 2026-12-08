@@ -28,15 +28,15 @@ abstract class ForeignKeypad(inputManager: InputManager) : Keypad(inputManager) 
 			return
 		}
 
-		val oldLayout = layoutState.value
+		val oldLayout = layout.value
 
-		layoutState.value = if (dpadKeys.map { KeyCharacterMap.deviceHasKey(it) }.all { it }) {
+		layout.value = if (dpadKeys.map { KeyCharacterMap.deviceHasKey(it) }.all { it }) {
 			Layout.T9
 		} else {
 			Layout.NONE
 		}
 
-		if (oldLayout != layoutState.value) {
+		if (oldLayout != layout.value) {
 			onChange()
 		}
 	}
