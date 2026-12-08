@@ -37,7 +37,7 @@ class Calculator(private val settings: Settings, inputManager: InputManager) {
 		keypad.onAction = { action -> engine.onAction(action) }
 	}
 
-	fun destroy() { scope.cancel() }
+	fun destroy() { scope.cancel(); keypad.stopListening() }
 	fun listenForKeypadChange() = keypad.listenForChanges()
 	fun onAction(action: Action) = engine.onAction(action)
 	fun onKeyDown(keyCode: Int) = keypad.onKeyDown(keyCode)
